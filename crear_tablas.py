@@ -1,6 +1,7 @@
-from database import Base, engine
+from database.connection import Base, engine
 # Importamos los modelos para que SQLAlchemy los reconozca
-from models import Contacto, Proyecto, Responsable, Usuario
+from models.definitions import Contacto, Proyecto, Responsable, Usuario
+
 
 print("Conectando a Neon y creando tablas...")
 Base.metadata.create_all(bind=engine)
